@@ -1007,6 +1007,15 @@ footer {
     font-size: 14px;
 }
 
+.footer-photo {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #58A6FF;
+    margin-bottom: 15px;
+}
+
 footer p + p {
     margin-top: 8px;
 
