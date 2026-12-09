@@ -1,1162 +1,232 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Mohammed Anas M - Unity Game Developer portfolio featuring Unity, C#, gameplay programming, AI, UI systems and published games.">
-
+    <meta name="description" content="Mohammed Anas M - Unity game developer building AR games, gameplay systems and AI. Portfolio with playable projects and case studies.">
     <meta name="author" content="Mohammed Anas M">
-
     <title>Mohammed Anas M | Unity Game Developer</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-          rel="stylesheet">
-
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-
-
 <body>
 
-
-    <!-- ==============================
-         NAVIGATION
-    =============================== -->
-
-    <nav>
-
-        <h2>Mohammed Anas M</h2>
-
+<nav class="nav">
+    <div class="wrap">
+        <a href="#home" class="brand">anas<b>.</b>dev</a>
         <ul>
-
-            <li>
-                <a href="#home">Home</a>
-            </li>
-
-            <li>
-                <a href="#about">About</a>
-            </li>
-
-            <li>
-                <a href="#skills">Skills</a>
-            </li>
-
-            <li>
-                <a href="#projects">Projects</a>
-            </li>
-
-            <li>
-                <a href="#journey">Journey</a>
-            </li>
-
-            <li>
-                <a href="#contact">Contact</a>
-            </li>
-
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#journey">Journey</a></li>
         </ul>
+        <a href="#contact" class="cta">Hire me</a>
+    </div>
+</nav>
 
-    </nav>
+<!-- HERO -->
+<header class="hero" id="home">
+    <video data-loop autoplay muted loop playsinline preload="auto" poster="assets/videos/ar-tower-defense-poster.jpg">
+        <source src="assets/videos/ar-tower-defense-loop.mp4" type="video/mp4">
+    </video>
+    <div class="wrap hero-inner">
+        <p class="eyebrow">Unity Game Developer</p>
+        <h1>Mohammed<br><span>Anas M</span></h1>
+        <p class="lead">I build AR games and gameplay systems in Unity. Real tables, real floors, real rooms, with AI, custom shaders and hand-made 3D assets.</p>
+        <div class="btns">
+            <a href="#projects" class="btn primary">See my games</a>
+            <a href="resume/Anas_cv.pdf" download class="btn ghost">Download CV</a>
+        </div>
+        <div class="hero-tags">
+            <span class="chip">Unity 6</span>
+            <span class="chip">C#</span>
+            <span class="chip">AR Foundation</span>
+            <span class="chip">ARCore</span>
+            <span class="chip">URP shaders</span>
+            <span class="chip">Blender</span>
+        </div>
+    </div>
+</header>
 
-
-    <!-- ==============================
-         HERO
-    =============================== -->
-
-    <section class="hero" id="home">
-
-        <div class="hero-content">
-
-            <p class="hero-intro">
-                HELLO, I'M
-            </p>
-
-            <h1>
-                Mohammed<br>
-                <span>Anas M</span>
-            </h1>
-
-            <h2>
-                Unity Game Developer
-            </h2>
-
-            <p class="hero-description">
-
-                I build engaging 2D and 3D gameplay experiences
-                using Unity and C#, with a focus on gameplay systems,
-                AI, and interactive game mechanics.
-
-            </p>
-
-            <div class="buttons">
-
-                <a href="#projects"
-                   class="primary-btn">
-
-                    View Projects
-
-                </a>
-
-
-                <a href="resume/Anas_cv.pdf"
-                   download
-                   class="secondary-btn">
-
-                    Download CV
-
-                </a>
-
-            </div>
-
+<!-- PROJECTS -->
+<section id="projects">
+    <div class="wrap">
+        <div class="head reveal">
+            <p class="eyebrow">Featured work</p>
+            <h2>Games I've built</h2>
+            <p>One new game every week. These are my latest AR projects.</p>
         </div>
 
-    </section>
+        <div class="featured">
+            <a class="feature reveal" href="projects/ar-tower-defense.html">
+                <div class="media">
+                    <span class="badge accent">AR GAME</span>
+                    <video data-loop muted loop playsinline preload="metadata" poster="assets/videos/ar-tower-defense-poster.jpg">
+                        <source src="assets/videos/ar-tower-defense-loop.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="body">
+                    <h3>AR Tower Defense</h3>
+                    <p>A tower defense battlefield that sits on your real table. Build towers, fight boss waves, and walk around the action in real space.</p>
+                    <div class="tags"><span>Unity</span><span>AR Foundation</span><span>ARCore</span><span>Blender</span></div>
+                    <span class="more">Read case study</span>
+                </div>
+            </a>
 
-
-    <!-- ==============================
-         ABOUT
-    =============================== -->
-
-    <section class="about" id="about">
-
-        <div class="section-title">
-
-            <h2>About Me</h2>
-
-            <div class="underline"></div>
-
+            <div class="feature coming reveal">
+                <div class="media">
+                    <span class="badge accent">AR GAME &middot; NEW</span>
+                    <span>COMING NEXT WEEK</span>
+                </div>
+                <div class="body">
+                    <h3>AR Portal Door</h3>
+                    <p>Scan your floor, place a door, knock, and step through into a Kerala beach at sunset. A stencil-buffer portal with custom shaders and procedural audio.</p>
+                    <div class="tags"><span>Unity</span><span>Stencil portal</span><span>Shaders</span><span>Blender</span></div>
+                    <span class="more" style="opacity:.5">Case study soon</span>
+                </div>
+            </div>
         </div>
 
+        <div class="grid">
+            <a class="card reveal" href="https://mohammed-anas-m.itch.io/stolen-justice" target="_blank" rel="noopener noreferrer">
+                <div class="media">
+                    <span class="badge">PC &middot; RELEASED</span>
+                    <video data-loop muted loop playsinline preload="metadata">
+                        <source src="assets/videos/stolen-justice.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="body">
+                    <h3>Stolen Justice</h3>
+                    <p>A 3D stealth game with guard AI, CCTV, lasers, keys and treasure. Released on itch.io.</p>
+                    <div class="tags"><span>Unity</span><span>C#</span><span>AI</span><span>URP</span></div>
+                    <span class="more">Play on itch.io</span>
+                </div>
+            </a>
 
-        <div class="about-content">
+            <a class="card reveal" href="https://lnkd.in/p/dZfMZ5va" target="_blank" rel="noopener noreferrer">
+                <div class="media"><img src="assets/images/neon-harvest.png" alt="Neon Harvest" loading="lazy"></div>
+                <div class="body">
+                    <h3>Neon Harvest</h3>
+                    <p>A 2D farming survival game with tile-based farming, resources and enemy corruption.</p>
+                    <div class="tags"><span>Unity</span><span>C#</span><span>2D</span></div>
+                    <span class="more">Watch gameplay</span>
+                </div>
+            </a>
 
+            <a class="card reveal" href="https://lnkd.in/p/dWBf4cCR" target="_blank" rel="noopener noreferrer">
+                <div class="media"><img src="assets/images/tower-defense.png" alt="Tower Defense" loading="lazy"></div>
+                <div class="body">
+                    <h3>Tower Defense</h3>
+                    <p>Enemy waves, tower upgrades, shooting and AI pathfinding.</p>
+                    <div class="tags"><span>Unity</span><span>AI</span><span>Strategy</span></div>
+                    <span class="more">Watch gameplay</span>
+                </div>
+            </a>
 
-            <div class="about-text">
+            <a class="card reveal" href="https://lnkd.in/p/dAAR3p8B" target="_blank" rel="noopener noreferrer">
+                <div class="media"><img src="assets/images/star-shooter.png" alt="Star Shooter" loading="lazy"></div>
+                <div class="body">
+                    <h3>Star Shooter</h3>
+                    <p>An arcade space shooter with enemy spawning, scoring, sound and UI.</p>
+                    <div class="tags"><span>Unity</span><span>2D</span><span>Arcade</span></div>
+                    <span class="more">Watch gameplay</span>
+                </div>
+            </a>
 
-                <p>
+            <a class="card reveal" href="https://www.linkedin.com/in/anas-mohammed-b79b15409" target="_blank" rel="noopener noreferrer">
+                <div class="media"><img src="assets/images/catch-the-stars.png" alt="Catch The Stars" loading="lazy"></div>
+                <div class="body">
+                    <h3>Catch The Stars</h3>
+                    <p>A casual 2D mobile game: catch falling stars and chase the high score.</p>
+                    <div class="tags"><span>Unity</span><span>2D</span><span>Mobile</span></div>
+                    <span class="more">View on LinkedIn</span>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
 
-                    I'm <strong>Mohammed Anas M</strong>, a passionate
-                    Unity Game Developer with hands-on experience creating
-                    2D and 3D games using Unity and C#. I enjoy designing
-                    gameplay systems, implementing AI, building user
-                    interfaces, and solving programming challenges.
-
-                </p>
-
-
-                <p>
-
-                    I recently completed and published
-                    <strong>Stolen Justice</strong>, my first published
-                    Unity game. It is a third-person stealth game featuring
-                    guard AI, security cameras, laser systems, locked rooms,
-                    treasure hunting, mission statistics, and a
-                    story-driven ending.
-
-                </p>
-
-
-                <p>
-
-                    My goal is to become a professional game developer
-                    and contribute to creating memorable gaming experiences.
-
-                </p>
-
+<!-- SKILLS -->
+<section class="skills" id="skills">
+    <div class="wrap">
+        <div class="head reveal">
+            <p class="eyebrow">Toolbox</p>
+            <h2>What I work with</h2>
+        </div>
+        <div class="skill-grid">
+            <div class="skill reveal">
+                <h3>Gameplay &amp; AI</h3>
+                <ul><li>C# gameplay systems</li><li>Enemy AI, patrol and chase</li><li>Pathfinding and waves</li><li>Character controllers</li></ul>
             </div>
+            <div class="skill reveal">
+                <h3>AR</h3>
+                <ul><li>AR Foundation 6</li><li>ARCore plane detection</li><li>Anchors and placement</li><li>Android builds</li></ul>
+            </div>
+            <div class="skill reveal">
+                <h3>Graphics</h3>
+                <ul><li>URP and custom shaders</li><li>Stencil-buffer portals</li><li>Blender modelling</li><li>Lighting and VFX</li></ul>
+            </div>
+            <div class="skill reveal">
+                <h3>Production</h3>
+                <ul><li>UI, HUD and menus</li><li>Scene management</li><li>Procedural audio</li><li>Git and GitHub</li></ul>
+            </div>
+        </div>
+    </div>
+</section>
 
-
+<!-- ABOUT -->
+<section id="about">
+    <div class="wrap about">
+        <img src="assets/images/anas-photo.jpg" alt="Mohammed Anas M" loading="lazy" class="reveal">
+        <div class="reveal">
+            <p class="eyebrow">About</p>
+            <h2 style="font-size:2.4rem;margin-bottom:20px">Hi, I'm Anas.</h2>
+            <p>I'm a Unity game developer who likes games that blend into the real world. I enjoy gameplay systems, AI, shaders, and building the 3D assets myself.</p>
+            <p>I published my first game, <strong>Stolen Justice</strong>, in 2026, and now ship a new game every week. I'm looking for a junior Unity or AR developer role where I can keep building.</p>
             <div class="stats">
-
-
-                <div class="card">
-
-                    <h3>6+</h3>
-
-                    <p>
-                        Unity Projects
-                    </p>
-
-                </div>
-
-
-                <div class="card">
-
-                    <h3>EXR</h3>
-
-                    <p>
-                        Game Development
-                    </p>
-
-                </div>
-
-
-                <div class="card">
-
-                    <h3>BCA</h3>
-
-                    <p>
-                        Graduate
-                    </p>
-
-                </div>
-
-
-                <div class="card">
-
-                    <h3>2026</h3>
-
-                    <p>
-                        Released Stolen Justice
-                    </p>
-
-                </div>
-
-
+                <div class="stat"><b>6+</b><span>Unity games</span></div>
+                <div class="stat"><b>2</b><span>AR games</span></div>
+                <div class="stat"><b>BCA</b><span>Graduate</span></div>
             </div>
-
         </div>
+    </div>
+</section>
 
-    </section>
-
-
-    <!-- ==============================
-         SKILLS
-    =============================== -->
-
-    <section class="skills" id="skills">
-
-        <div class="section-title">
-
-            <h2>Skills</h2>
-
-            <div class="underline"></div>
-
+<!-- JOURNEY -->
+<section id="journey" class="skills">
+    <div class="wrap">
+        <div class="head reveal">
+            <p class="eyebrow">Journey</p>
+            <h2>Learning and experience</h2>
         </div>
-
-
-        <div class="skills-grid">
-
-
-            <div class="skill-card">
-
-                <h3>
-                    🎮 Unity Engine
-                </h3>
-
-                <p>
-                    Building 2D and 3D games with gameplay systems
-                    and level management.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <h3>
-                    💻 C# Programming
-                </h3>
-
-                <p>
-                    Object-Oriented Programming, gameplay logic,
-                    and clean scripting.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <h3>
-                    🤖 Enemy AI
-                </h3>
-
-                <p>
-                    Patrol systems, detection, chasing,
-                    and AI state management.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <h3>
-                    🎯 Gameplay Programming
-                </h3>
-
-                <p>
-                    Player movement, interactions, collectibles,
-                    and game mechanics.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <h3>
-                    🕹 Character Controller
-                </h3>
-
-                <p>
-                    Movement, animation, jumping, crouching,
-                    and camera systems.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <h3>
-                    🖥 UI Systems
-                </h3>
-
-                <p>
-                    Menus, HUD, pause systems, game over screens,
-                    and score tracking.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <h3>
-                    📂 Scene Management
-                </h3>
-
-                <p>
-                    Loading scenes, checkpoints, game flow,
-                    and transitions.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <h3>
-                    🔧 Git & GitHub
-                </h3>
-
-                <p>
-                    Version control and project collaboration.
-                </p>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-    <!-- ==============================
-         PROJECTS
-    =============================== -->
-
-    <section class="projects" id="projects">
-
-
-        <div class="section-title">
-
-            <p class="section-label">
-                FEATURED WORK
-            </p>
-
-            <h2>
-                Stolen Justice
-            </h2>
-
-            <div class="underline"></div>
-
-        </div>
-
-
-        <!-- Featured Project -->
-
-        <div class="featured-project">
-
-
-            <div class="featured-image">
-
-                <img
-                    src="assets/images/stolen-justice.png"
-                    alt="Stolen Justice gameplay"
-                    class="project-screenshot">
-
-            </div>
-
-
-            <div class="featured-content">
-
-
-                <span class="status">
-                    ✅ Released on itch.io
-                </span>
-
-
-                <h2>
-                    Stolen Justice
-                </h2>
-
-
-                <p class="project-description">
-
-                    Stolen Justice is a completed 3D stealth game
-                    inspired by Robbery Bob, developed in Unity
-                    using C#. Players infiltrate a mansion, avoid
-                    CCTV cameras, laser security systems, and
-                    patrolling guards, collect keys, unlock
-                    restricted areas, steal valuable treasure,
-                    and escape without triggering the alarm.
-
-                </p>
-
-
-                <div class="project-features">
-
-
-                    <div>
-                        <span>01</span>
-                        <p>Stealth Gameplay</p>
-                    </div>
-
-
-                    <div>
-                        <span>02</span>
-                        <p>Guard AI</p>
-                    </div>
-
-
-                    <div>
-                        <span>03</span>
-                        <p>CCTV Detection</p>
-                    </div>
-
-
-                    <div>
-                        <span>04</span>
-                        <p>Laser Security</p>
-                    </div>
-
-
-                    <div>
-                        <span>05</span>
-                        <p>Key & Door System</p>
-                    </div>
-
-
-                    <div>
-                        <span>06</span>
-                        <p>Treasure Collection</p>
-                    </div>
-
-
-                </div>
-
-
-                <div class="tech">
-
-                    <span>Unity</span>
-                    <span>C#</span>
-                    <span>3D</span>
-                    <span>AI</span>
-                    <span>URP</span>
-
-                </div>
-
-
-                <div class="project-buttons">
-
-
-                    <a
-                        href="https://mohammed-anas-m.itch.io/stolen-justice"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="primary-project-btn">
-
-                        🎮 Play on itch.io
-
-                    </a>
-
-
-                    <a
-                        href="https://lnkd.in/p/dw27MStB"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="secondary-project-btn">
-
-                        ▶ Watch Gameplay
-
-                    </a>
-
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- Other Projects -->
-
-        <div class="section-title other-title">
-
-            <p class="section-label">
-                MORE WORK
-            </p>
-
-            <h2>
-                Other Projects
-            </h2>
-
-            <div class="underline"></div>
-
-        </div>
-
-
-        <div class="project-grid">
-
-
-            <!-- AR Tower Defense -->
-
-            <div class="project-card">
-
-                <div class="project-thumbnail">
-
-                    <img
-                        src="assets/images/ar-tower-defense.jpg"
-                        alt="AR Tower Defense"
-                        class="project-card-image">
-
-                </div>
-
-
-                <div class="project-info">
-
-                    <span class="project-number">
-                        01
-                    </span>
-
-                    <h3>
-                        AR Tower Defense
-                    </h3>
-
-                    <p>
-
-                        An augmented reality tower defense game
-                        that sits on a real table. Build towers,
-                        survive boss waves, use rain and thunder
-                        powers, and walk around the battlefield
-                        in real space.
-
-                    </p>
-
-
-                    <div class="project-tags">
-
-                        <span>Unity</span>
-                        <span>AR Foundation</span>
-                        <span>ARCore</span>
-                        <span>Blender</span>
-
-                    </div>
-
-
-                    <a
-                        href="https://www.linkedin.com/in/anas-mohammed-b79b15409"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="gameplay-link">
-
-                        ▶ Watch Gameplay
-
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- Neon Harvest -->
-
-            <div class="project-card">
-
-                <div class="project-thumbnail">
-
-                    <img
-                        src="assets/images/neon-harvest.png"
-                        alt="Neon Harvest"
-                        class="project-card-image">
-
-                </div>
-
-
-                <div class="project-info">
-
-                    <span class="project-number">
-                        02
-                    </span>
-
-                    <h3>
-                        Neon Harvest
-                    </h3>
-
-                    <p>
-
-                        A 2D farming survival game featuring
-                        tile-based farming, harvesting,
-                        resource management, and enemy
-                        corruption mechanics.
-
-                    </p>
-
-
-                    <div class="project-tags">
-
-                        <span>Unity</span>
-                        <span>C#</span>
-                        <span>2D</span>
-
-                    </div>
-
-
-                    <a
-                        href="https://lnkd.in/p/dZfMZ5va"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="gameplay-link">
-
-                        ▶ Watch Gameplay
-
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- Tower Defense -->
-
-            <div class="project-card">
-
-                <div class="project-thumbnail">
-
-                    <img
-                        src="assets/images/tower-defense.png"
-                        alt="Tower Defense"
-                        class="project-card-image">
-
-                </div>
-
-
-                <div class="project-info">
-
-                    <span class="project-number">
-                        03
-                    </span>
-
-                    <h3>
-                        Tower Defense
-                    </h3>
-
-                    <p>
-
-                        A strategy game featuring enemy waves,
-                        tower upgrades, shooting mechanics,
-                        and AI pathfinding.
-
-                    </p>
-
-
-                    <div class="project-tags">
-
-                        <span>Unity</span>
-                        <span>AI</span>
-                        <span>Strategy</span>
-
-                    </div>
-
-
-                    <a
-                        href="https://lnkd.in/p/dWBf4cCR"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="gameplay-link">
-
-                        ▶ Watch Gameplay
-
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- Star Shooter -->
-
-            <div class="project-card">
-
-                <div class="project-thumbnail">
-
-                    <img
-                        src="assets/images/star-shooter.png"
-                        alt="Star Shooter"
-                        class="project-card-image">
-
-                </div>
-
-
-                <div class="project-info">
-
-                    <span class="project-number">
-                        04
-                    </span>
-
-                    <h3>
-                        Star Shooter
-                    </h3>
-
-                    <p>
-
-                        An arcade space shooter featuring
-                        enemy spawning, scoring, sound effects,
-                        and gameplay UI.
-
-                    </p>
-
-
-                    <div class="project-tags">
-
-                        <span>Unity</span>
-                        <span>2D</span>
-                        <span>Arcade</span>
-
-                    </div>
-
-
-                    <a
-                        href="https://lnkd.in/p/dAAR3p8B"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="gameplay-link">
-
-                        ▶ Watch Gameplay
-
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- Catch The Stars -->
-
-            <div class="project-card">
-
-                <div class="project-thumbnail">
-
-                    <img
-                        src="assets/images/catch-the-stars.png"
-                        alt="Catch The Stars"
-                        class="project-card-image">
-
-                </div>
-
-
-                <div class="project-info">
-
-                    <span class="project-number">
-                        05
-                    </span>
-
-                    <h3>
-                        Catch The Stars
-                    </h3>
-
-                    <p>
-
-                        A casual 2D game where players catch
-                        falling stars, avoid misses, and try
-                        to achieve the highest score.
-
-                    </p>
-
-
-                    <div class="project-tags">
-
-                        <span>Unity</span>
-                        <span>2D</span>
-                        <span>Mobile</span>
-
-                    </div>
-
-
-                    <a
-                        href="https://lnkd.in/p/d_ihjs_3"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="gameplay-link">
-
-                        ▶ Watch Gameplay
-
-                    </a>
-
-                </div>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-    <!-- ==============================
-         JOURNEY
-    =============================== -->
-
-    <section class="journey" id="journey">
-
-
-        <div class="section-title">
-
-            <p class="section-label">
-                MY JOURNEY
-            </p>
-
-            <h2>
-                Learning & Experience
-            </h2>
-
-            <div class="underline"></div>
-
-        </div>
-
-
         <div class="timeline">
-
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-date">
-                        2022 — 2025
-                    </span>
-
-                    <h3>
-                        Bachelor of Computer Applications
-                    </h3>
-
-                    <h4>
-                        Koshys Institution of Management Studies
-                    </h4>
-
-                    <p>
-
-                        Completed my BCA degree with a foundation
-                        in computer applications, programming,
-                        software development, and problem solving.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-date">
-                        2026
-                    </span>
-
-                    <h3>
-                        Unity Game Development Training
-                    </h3>
-
-                    <h4>
-                        EXR Games
-                    </h4>
-
-                    <p>
-
-                        Focused on Unity game development using C#,
-                        gameplay programming, game mechanics, UI,
-                        physics, animation, and 2D/3D development.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-date">
-                        2026
-                    </span>
-
-                    <h3>
-                        Global Game Jam 2026
-                    </h3>
-
-                    <h4>
-                        Kerala
-                    </h4>
-
-                    <p>
-
-                        Participated in Global Game Jam 2026,
-                        gaining experience in rapid game development,
-                        teamwork, prototyping, and creating gameplay
-                        within a limited time.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-
-                    <span class="timeline-date">
-                        2026
-                    </span>
-
-                    <h3>
-                        Stolen Justice
-                    </h3>
-
-                    <h4>
-                        Published Unity Game
-                    </h4>
-
-                    <p>
-
-                        Developed and published Stolen Justice,
-                        a 3D stealth game featuring guard AI,
-                        CCTV detection, laser security, locked
-                        doors, collectibles, treasure hunting,
-                        and mission progression.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-
+            <div class="step reveal"><small>2026</small><h3>AR games, one every week</h3><p>AR Tower Defense and AR Portal Door, built with AR Foundation, custom shaders and Blender assets.</p></div>
+            <div class="step reveal"><small>2026</small><h3>Stolen Justice released</h3><p>A 3D stealth game with guard AI, CCTV detection, laser security, locked doors and treasure.</p></div>
+            <div class="step reveal"><small>2026</small><h3>Global Game Jam, Kerala</h3><p>Rapid prototyping and teamwork, building a game within the time limit.</p></div>
+            <div class="step reveal"><small>2026</small><h3>Unity Game Development Training, EXR Games</h3><p>Gameplay programming, mechanics, UI, physics, animation, 2D and 3D.</p></div>
+            <div class="step reveal"><small>2022 &ndash; 2025</small><h3>Bachelor of Computer Applications</h3><p>Koshys Institution of Management Studies.</p></div>
         </div>
+    </div>
+</section>
 
-    </section>
-
-
-    <!-- ==============================
-         CONTACT
-    =============================== -->
-
-    <section class="contact" id="contact">
-
-
-        <div class="section-title">
-
-            <p class="section-label">
-                GET IN TOUCH
-            </p>
-
-            <h2>
-                Contact Me
-            </h2>
-
-            <div class="underline"></div>
-
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <div class="wrap reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's build something.</h2>
+        <p>I'm open to Unity and AR developer roles. Send me a message and I'll reply quickly.</p>
+        <div class="btns">
+            <a class="btn primary" href="mailto:mohammedanas984627@gmail.com">Email me</a>
+            <a class="btn ghost" href="https://www.linkedin.com/in/anas-mohammed-b79b15409" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn ghost" href="https://github.com/anas2444" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
+    </div>
+</section>
 
+<footer>&copy; 2026 Mohammed Anas M &middot; Unity Game Developer</footer>
 
-        <div class="contact-content">
-
-
-            <div class="contact-text">
-
-                <h3>
-                    Let's Build Something Together
-                </h3>
-
-                <p>
-
-                    I'm currently looking for opportunities
-                    as a Unity Game Developer. If you'd like
-                    to discuss a project, job opportunity,
-                    or collaboration, feel free to get in touch.
-
-                </p>
-
-            </div>
-
-
-            <div class="contact-links">
-
-
-                <a
-                    href="mailto:mohammedanas984627@gmail.com"
-                    class="contact-card">
-
-                    <span>📧</span>
-
-                    <div>
-
-                        <h4>Email</h4>
-
-                        <p>
-                            mohammedanas984627@gmail.com
-                        </p>
-
-                    </div>
-
-                </a>
-
-
-                <a
-                    href="tel:+919526055856"
-                    class="contact-card">
-
-                    <span>📱</span>
-
-                    <div>
-
-                        <h4>Phone</h4>
-
-                        <p>
-                            9526055856
-                        </p>
-
-                    </div>
-
-                </a>
-
-
-                <a
-                    href="https://www.linkedin.com/in/anas-mohammed-b79b15409"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="contact-card">
-
-                    <span>💼</span>
-
-                    <div>
-
-                        <h4>LinkedIn</h4>
-
-                        <p>
-                            View my LinkedIn profile
-                        </p>
-
-                    </div>
-
-                </a>
-
-
-                <a
-                    href="https://github.com/anas2444"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="contact-card">
-
-                    <span>🐙</span>
-
-                    <div>
-
-                        <h4>GitHub</h4>
-
-                        <p>
-                            View my projects
-                        </p>
-
-                    </div>
-
-                </a>
-
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ==============================
-         FOOTER
-    =============================== -->
-
-    <footer>
-
-        <img
-            src="assets/images/anas-photo.jpg"
-            alt="Mohammed Anas M"
-            class="footer-photo"
-        >
-
-        <p>
-            © 2026 Mohammed Anas M. All rights reserved.
-        </p>
-
-        <p>
-            Unity Game Developer
-        </p>
-
-    </footer>
-
-
-    <!-- BACK TO TOP -->
-
-    <button id="topBtn" aria-label="Back to top">
-        ↑
-    </button>
-
-
-    <!-- ScrollReveal -->
-
-    <script src="https://unpkg.com/scrollreveal"></script>
-
-    <!-- Main JavaScript -->
-
-    <script src="script.js"></script>
-
-
+<script src="script.js"></script>
 </body>
-
 </html>
