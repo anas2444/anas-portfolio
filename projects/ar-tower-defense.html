@@ -3,12 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AR Tower Defense: a Unity AR Foundation tower defense game that plays on your real table. Case study by Mohammed Anas M.">
+    <meta name="theme-color" content="#07080d">
     <title>AR Tower Defense | Mohammed Anas M</title>
+    <meta name="description" content="AR Tower Defense: a Unity AR Foundation tower defense game that plays on your real table. Case study by Mohammed Anas M.">
+    <meta name="author" content="Mohammed Anas M">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AR Tower Defense | Mohammed Anas M">
+    <meta property="og:description" content="AR Tower Defense: a Unity AR Foundation tower defense game that plays on your real table. Case study by Mohammed Anas M.">
+    <meta property="og:image" content="https://anas2444.github.io/anas-portfolio/assets/videos/ar-tower-defense-poster.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307080d'/%3E%3Cpath d='M18 44V20l28 24V20' fill='none' stroke='%233df2c4' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../style.css">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
@@ -19,6 +28,7 @@
             <li><a href="../index.html#projects">Projects</a></li>
             <li><a href="../index.html#skills">Skills</a></li>
             <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#journey">Journey</a></li>
         </ul>
         <a href="../index.html#contact" class="cta">Hire me</a>
     </div>
@@ -30,11 +40,12 @@
     </video>
     <div class="wrap">
         <a href="../index.html#projects" class="back">&larr; All projects</a>
-        <p class="eyebrow">AR Game &middot; Case study</p>
+        <p class="eyebrow">AR GAME &middot; ANDROID &middot; Case study</p>
         <h1>AR Tower Defense</h1>
         <p>A tower defense battlefield that sits on your real table. Build towers, fight boss waves, and walk around the action in real space.</p>
         <div class="btns">
-            <a class="btn primary" href="https://www.linkedin.com/in/anas-mohammed-b79b15409" target="_blank" rel="noopener noreferrer">Watch the full video</a>
+            <a class="btn primary" href="https://www.linkedin.com/in/anas-mohammed-b79b15409" target="_blank" rel="noopener noreferrer">See it on LinkedIn</a>
+            <a class="btn ghost" href="tower-defense.html">Play the 2D version</a>
         </div>
     </div>
 </header>
@@ -42,53 +53,39 @@
 <section style="padding-top:60px">
     <div class="wrap">
         <div class="facts reveal">
-            <div class="fact"><small>Engine</small><b>Unity 6 &middot; URP</b></div>
-            <div class="fact"><small>Platform</small><b>Android (ARCore)</b></div>
-            <div class="fact"><small>Role</small><b>Solo developer</b></div>
-            <div class="fact"><small>Tools</small><b>C#, Blender</b></div>
+            <div class="fact"><small>Engine</small><b>Unity 6 &middot; URP</b></div><div class="fact"><small>Platform</small><b>Android (ARCore)</b></div><div class="fact"><small>Role</small><b>Solo developer</b></div><div class="fact"><small>Tools</small><b>C#, Blender</b></div>
         </div>
 
         <div class="cols">
             <div class="reveal">
                 <h2>What I built</h2>
-                <ul>
-                    <li><b>Table placement.</b> The battlefield locks onto a real surface found by ARCore, and you can pinch to resize, twist to rotate and drag to move it.</li>
-                    <li><b>Four towers, three upgrade levels each.</b> Every tower has its own damage, range and fire speed.</li>
-                    <li><b>Ten waves with a boss.</b> Enemy types change as you go, including flying crows, healers and an angry granny boss.</li>
-                    <li><b>Rain and thunder powers.</b> Two special abilities with cooldowns that you can use to turn a wave around.</li>
-                    <li><b>Full game UI.</b> Health, coins, wave progress, tower shop, upgrade panel, pause and speed controls.</li>
-                    <li><b>Hand-made 3D models.</b> Towers, enemies and the island were modelled in Blender and brought into Unity.</li>
-                </ul>
+                <ul><li><b>Table placement.</b> The battlefield locks onto a real surface found by ARCore. Pinch to resize, twist to rotate and drag to move it.</li><li><b>Four towers, three upgrade levels each.</b> Every tower has its own damage, range and fire speed.</li><li><b>Ten waves with a boss.</b> Enemy types change as you go, including flying crows, healers and an angry granny boss.</li><li><b>Rain and thunder powers.</b> Two special abilities you can use to turn a wave around.</li><li><b>Full game UI.</b> Health, coins, wave progress, tower shop, upgrade panel, pause and speed controls.</li><li><b>Hand-made 3D models.</b> Towers, enemies and the island were modelled in Blender and brought into Unity.</li></ul>
             </div>
             <div class="reveal">
                 <h2>Things that were hard</h2>
-                <ul>
-                    <li><b>Making it feel real.</b> The island has to stay put while you walk around, so it is anchored to the tracked surface instead of the camera.</li>
-                    <li><b>Table scale.</b> A tower defense map is big. I tuned the size so the whole path fits on a table, but towers are still readable on a phone.</li>
-                    <li><b>Touch controls in AR.</b> Placing towers and moving the map both use touch, so gestures had to be separated clearly.</li>
-                    <li><b>Performance on a phone.</b> Low-poly Blender models and simple materials keep it smooth while the camera feed runs.</li>
-                </ul>
+                <ul><li><b>Making it feel real.</b> The island has to stay put while you walk around, so it is anchored to the tracked surface instead of the camera.</li><li><b>Table scale.</b> A tower defense map is big. I tuned the size so the whole path fits on a table, but towers stay readable on a phone.</li><li><b>Touch controls in AR.</b> Placing towers and moving the map both use touch, so the gestures had to be separated clearly.</li><li><b>Performance on a phone.</b> Low-poly Blender models and simple materials keep it smooth while the camera feed runs.</li></ul>
             </div>
         </div>
 
         <div class="head reveal">
             <p class="eyebrow">Screenshots</p>
-            <h2>In the real room</h2>
+            <h2>In the game</h2>
         </div>
         <div class="shots reveal">
-            <img src="../assets/images/ar-tower-defense.jpg" alt="AR Tower Defense boss fight on a real table" loading="lazy">
-            <img src="../assets/images/ar-tower-defense-2.jpg" alt="AR Tower Defense wave 6 from another angle" loading="lazy">
+            <img src="../assets/images/ar-tower-defense.jpg" alt="AR Tower Defense screenshot 1" loading="lazy">
+            <img src="../assets/images/ar-tower-defense-2.jpg" alt="AR Tower Defense screenshot 2" loading="lazy">
         </div>
     </div>
 </section>
 
-<section class="contact">
+<section class="contact" style="padding-top:20px">
     <div class="wrap reveal">
-        <p class="eyebrow">Next</p>
-        <h2>Want to see more?</h2>
+        <p class="eyebrow">More games</p>
+        <h2>Keep exploring</h2>
         <div class="btns">
-            <a class="btn primary" href="../index.html#projects">Back to projects</a>
-            <a class="btn ghost" href="../index.html#contact">Contact me</a>
+            <a class="btn ghost" href="stolen-justice.html">&larr; Stolen Justice</a>
+            <a class="btn primary" href="../index.html#projects">All projects</a>
+            <a class="btn ghost" href="neon-harvest.html">Neon Harvest &rarr;</a>
         </div>
     </div>
 </section>
