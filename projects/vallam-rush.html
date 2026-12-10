@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07080d">
+    <title>Vallam Rush | Mohammed Anas M</title>
+    <meta name="description" content="Vallam Rush: a Meta Quest VR snake-boat rowing race in Unity with rhythm rowing, paddle physics and AI rivals. Case study by Mohammed Anas M.">
+    <meta name="author" content="Mohammed Anas M">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vallam Rush | Mohammed Anas M">
+    <meta property="og:description" content="Vallam Rush: a Meta Quest VR snake-boat rowing race in Unity with rhythm rowing, paddle physics and AI rivals. Case study by Mohammed Anas M.">
+    <meta property="og:image" content="https://anas2444.github.io/anas-portfolio/assets/videos/vallam-rush-poster.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307080d'/%3E%3Cpath d='M18 44V20l28 24V20' fill='none' stroke='%233df2c4' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<nav class="nav">
+    <div class="wrap">
+        <a href="../index.html" class="brand">anas<b>.</b>dev</a>
+        <ul>
+            <li><a href="../index.html#projects">Projects</a></li>
+            <li><a href="../index.html#skills">Skills</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#journey">Journey</a></li>
+        </ul>
+        <a href="../index.html#contact" class="cta">Hire me</a>
+    </div>
+</nav>
+
+<header class="case-hero">
+    <video data-loop autoplay muted loop playsinline preload="auto" poster="../assets/videos/vallam-rush-poster.jpg">
+        <source src="../assets/videos/vallam-rush-loop.mp4" type="video/mp4">
+    </video>
+    <div class="wrap">
+        <a href="../index.html#projects" class="back">&larr; All projects</a>
+        <p class="eyebrow">VR GAME &middot; META QUEST &middot; Case study</p>
+        <h1>Vallam Rush</h1>
+        <p>A Kerala snake-boat race in VR. Row with both controllers to the beat of a drum, build a combo to go faster, and race three rival boats to the finish.</p>
+        <div class="btns">
+            <a class="btn primary" href="../index.html#projects" target="_blank" rel="noopener noreferrer">See all projects</a>
+        </div>
+    </div>
+</header>
+
+<section style="padding-top:60px">
+    <div class="wrap">
+        <div class="facts reveal">
+            <div class="fact"><small>Engine</small><b>Unity 6 &middot; URP</b></div><div class="fact"><small>Platform</small><b>Meta Quest (OpenXR)</b></div><div class="fact"><small>Role</small><b>Solo developer</b></div><div class="fact"><small>Tools</small><b>C#, Blender, HLSL</b></div>
+        </div>
+
+        <div class="cols">
+            <div class="reveal">
+                <h2>What I built</h2>
+                <ul><li><b>Rhythm rowing.</b> A drum on the boat sets the beat. A stroke pulled on the beat builds a combo up to x8, and the combo adds speed.</li><li><b>Paddle physics.</b> The speed of each paddle blade through the water gives thrust, and pulling harder on one side turns the boat.</li><li><b>A real race.</b> Countdown, three checkpoint gates that give a speed boost, three AI rival boats and a finish screen with your place and time.</li><li><b>Rival AI.</b> Rivals use rubber-band pacing, so they stay close without feeling unfair, and each one has a team colour and rowers with animated paddles.</li><li><b>Water and effects.</b> Custom shaders for the waves, sky and toon boats, plus splash rings, spray and boat wakes drawn in one batch.</li><li><b>VR menus.</b> A main menu, pause menu and race-complete menu that you point at with the controller and click with the trigger.</li><li><b>Custom 3D art and sound.</b> The boat was modelled in Blender, and the splash sounds are real CC0 recordings.</li></ul>
+            </div>
+            <div class="reveal">
+                <h2>Things that were hard</h2>
+                <ul><li><b>Comfort.</b> Rowing is tiring in VR, so I shortened the race to about a minute, kept the drum quiet and made the thrust forgiving.</li><li><b>Reading the paddle.</b> The blade has to hang down in the water the way a real paddle does, so its angle and length are tuned from the controller pose.</li><li><b>Text in VR.</b> Built-in UI does not work well in a headset, so the HUD and menus are 3D text with a custom shader.</li><li><b>Performance.</b> Combined meshes, one draw call for the effects and a scene baked into the Hierarchy keep it light for Quest hardware. I have not yet measured the frame rate on the headset.</li></ul>
+            </div>
+        </div>
+
+        <div class="head reveal">
+            <p class="eyebrow">Screenshots</p>
+            <h2>In the game</h2>
+        </div>
+        <div class="shots reveal">
+            <img src="../assets/images/vallam-rush-menu.jpg" alt="Vallam Rush screenshot 1" loading="lazy">
+            <img src="../assets/images/vallam-rush-rivals.jpg" alt="Vallam Rush screenshot 2" loading="lazy">
+            <img src="../assets/images/vallam-rush-gate.jpg" alt="Vallam Rush screenshot 3" loading="lazy">
+            <img src="../assets/images/vallam-rush-finishline.jpg" alt="Vallam Rush screenshot 4" loading="lazy">
+            <img src="../assets/images/vallam-rush-editor-1.jpg" alt="Vallam Rush screenshot 5" loading="lazy">
+            <img src="../assets/images/vallam-rush-editor-2.jpg" alt="Vallam Rush screenshot 6" loading="lazy">
+        </div>
+    </div>
+</section>
+
+<section class="contact" style="padding-top:20px">
+    <div class="wrap reveal">
+        <p class="eyebrow">More games</p>
+        <h2>Keep exploring</h2>
+        <div class="btns">
+            <a class="btn ghost" href="tower-defense.html">&larr; Tower Defense</a>
+            <a class="btn primary" href="../index.html#projects">All projects</a>
+            <a class="btn ghost" href="stolen-justice.html">Stolen Justice &rarr;</a>
+        </div>
+    </div>
+</section>
+
+<footer>&copy; 2026 Mohammed Anas M &middot; Unity Game Developer</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>
