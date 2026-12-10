@@ -1,3 +1,7 @@
+// always open at the top, not where the browser left off last time (a link with #section still jumps there)
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+if (!location.hash) window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+
 // fade sections in as they scroll into view
 const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
