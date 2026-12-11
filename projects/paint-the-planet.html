@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07080d">
+    <title>Paint the Planet | Mohammed Anas M</title>
+    <meta name="description" content="Paint the Planet: a calm Unity game where a jelly blob paints grey planets back into colour. 5 planets, each with its own twist. Case study by Mohammed Anas M.">
+    <meta name="author" content="Mohammed Anas M">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Paint the Planet | Mohammed Anas M">
+    <meta property="og:description" content="Paint the Planet: a calm Unity game where a jelly blob paints grey planets back into colour. 5 planets, each with its own twist. Case study by Mohammed Anas M.">
+    <meta property="og:image" content="https://anas2444.github.io/anas-portfolio/assets/videos/paint-the-planet-poster.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307080d'/%3E%3Cpath d='M18 44V20l28 24V20' fill='none' stroke='%233df2c4' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<nav class="nav">
+    <div class="wrap">
+        <a href="../index.html" class="brand">anas<b>.</b>dev</a>
+        <ul>
+            <li><a href="../index.html#projects">Projects</a></li>
+            <li><a href="../index.html#skills">Skills</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#journey">Journey</a></li>
+        </ul>
+        <a href="../index.html#contact" class="cta">Hire me</a>
+    </div>
+</nav>
+
+<header class="case-hero">
+    <video data-loop autoplay muted loop playsinline preload="auto" poster="../assets/videos/paint-the-planet-poster.jpg">
+        <source src="../assets/videos/paint-the-planet-loop.mp4" type="video/mp4">
+    </video>
+    <div class="wrap">
+        <a href="../index.html#projects" class="back">&larr; All projects</a>
+        <p class="eyebrow">PC GAME &middot; UNITY 6 &middot; Case study</p>
+        <h1>Paint the Planet</h1>
+        <p>A calm game about turning grey into colour. Roll a jelly blob around small planets, light up colour wells and watch each world bloom, across 5 planets that each have their own twist.</p>
+        <div class="btns">
+            <a class="btn primary" href="#shots">See screenshots</a>
+            <a class="btn ghost" href="../index.html#projects">See all projects</a>
+        </div>
+    </div>
+</header>
+
+<section style="padding-top:60px">
+    <div class="wrap">
+        <div class="facts reveal">
+            <div class="fact"><small>Engine</small><b>Unity 6 &middot; URP</b></div><div class="fact"><small>Platform</small><b>Windows PC</b></div><div class="fact"><small>Role</small><b>Solo developer</b></div><div class="fact"><small>Tools</small><b>C#, Blender, HLSL</b></div>
+        </div>
+
+        <div class="cols">
+            <div class="reveal">
+                <h2>What I built</h2>
+                <ul><li><b>Painting by moving.</b> The blob turns the ground to colour as it rolls, and grass, flowers and trees bloom in behind it.</li><li><b>Colour wells.</b> Each planet has wells to restore. Lighting one sends a wave of colour across the planet.</li><li><b>5 planets, 5 twists.</b> Lily-pad bridges, bounce mushrooms, wind lanes and an ice planet with an aurora and a night sky.</li><li><b>Round-world movement.</b> Gravity, camera and controls follow the curve of each planet, with a snappy jump and dash.</li><li><b>Full game flow.</b> Title, planet select, pause, settings, saves and an ending card after the last planet.</li><li><b>Custom look and sound.</b> Custom sky and ground shaders, models made in Blender, and procedural music and sound effects.</li></ul>
+            </div>
+            <div class="reveal">
+                <h2>Things that were hard</h2>
+                <ul><li><b>Walking on a sphere.</b> The player, camera and props all have to follow a changing up direction without flipping.</li><li><b>Props from Blender.</b> Trees first came in lying down, then upside down, so I fixed the axes and the pivot and now check every export in-game.</li><li><b>Painting the world.</b> The painted area has to grow smoothly and stay fast, even when a whole planet blooms at once.</li><li><b>Keeping it calm.</b> No timers or enemies, so the pacing and the audio had to feel relaxing.</li></ul>
+            </div>
+        </div>
+
+        <div class="head reveal">
+            <p class="eyebrow">Screenshots</p>
+            <h2>In the game</h2>
+        </div>
+        <div class="shots reveal" id="shots">
+            <img src="../assets/images/paint-the-planet-1.jpg" alt="Paint the Planet screenshot 1" loading="lazy">
+            <img src="../assets/images/paint-the-planet-2.jpg" alt="Paint the Planet screenshot 2" loading="lazy">
+            <img src="../assets/images/paint-the-planet-3.jpg" alt="Paint the Planet screenshot 3" loading="lazy">
+            <img src="../assets/images/paint-the-planet-4.jpg" alt="Paint the Planet screenshot 4" loading="lazy">
+            <img src="../assets/images/paint-the-planet-5.jpg" alt="Paint the Planet screenshot 5" loading="lazy">
+            <img src="../assets/images/paint-the-planet-6.jpg" alt="Paint the Planet screenshot 6" loading="lazy">
+        </div>
+    </div>
+</section>
+
+<section class="contact" style="padding-top:20px">
+    <div class="wrap reveal">
+        <p class="eyebrow">More games</p>
+        <h2>Keep exploring</h2>
+        <div class="btns">
+            <a class="btn ghost" href="vallam-rush.html">&larr; Vallam Rush</a>
+            <a class="btn primary" href="../index.html#projects">All projects</a>
+            <a class="btn ghost" href="ar-portal-door.html">AR Portal Door &rarr;</a>
+        </div>
+    </div>
+</section>
+
+<footer>&copy; 2026 Mohammed Anas M &middot; Unity Game Developer</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>
